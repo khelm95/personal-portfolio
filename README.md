@@ -74,3 +74,15 @@ All three pages displayed correctly during my visual testing. I checked for over
 
 ### Project Reflection
 Throughout this course, I learned how to build a website from the initial wireframe to a responsive, accessible, and interactive portfolio. I developed skills in HTML, CSS, JavaScript, accessibility, responsive design, and website deployment. This project helped me understand how important it is to consider both the appearance and functionality of a website, as well as the experience of the people using it.
+
+### Final Accessibility Verification
+
+After completing my final portfolio updates and publishing them to GitHub Pages, I tested all three pages again using the WAVE Accessibility Evaluation Tool.
+
+| Page | Errors | Contrast Errors | Alerts | AIM Score |
+|---|---|---|---|---|
+| Home | 0 | 0 | 0 | 10/10 |
+| Projects | 0 | 0 | 0 | 10/10 |
+| About/Contact | 0 | 0 | 0 | 10/10 |
+
+No accessibility errors were detected by WAVE during the final evaluation. I also manually reviewed the responsive layouts to ensure the website remained readable and usable across different screen sizes.
