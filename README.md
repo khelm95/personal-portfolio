@@ -43,3 +43,34 @@ I added a Random Fun Fact feature to my Home page using the Useless Facts API an
 
 ### Keyboard Accessibility
 I tested all JavaScript interactions using keyboard navigation. Buttons have visible focus indicators, and users can interact with the features without using a mouse.
+
+## Final Portfolio Improvements
+
+### Content Updates
+- Updated the Home page with a personal introduction and featured projects.
+- Replaced placeholder projects with actual projects completed throughout the course.
+- Added project descriptions, technologies used, skills demonstrated, and relevant links.
+- Updated the About/Contact page with my background, interests, technical skills, and future goals.
+- Included information about my design and development process.
+
+### Responsive Design Testing
+I tested all three pages using the browser's developer tools to make sure the website adapts to different screen sizes.
+
+- Small mobile: 320px
+- Tablet: 768px
+- Desktop layout
+
+All three pages displayed correctly during my visual testing. I checked for overlapping content, horizontal scrolling, readable text, and properly displayed images, buttons, and navigation.
+
+### Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- CSS Flexbox and Grid
+- Google Fonts (Poppins and Lato)
+- Useless Facts API
+- GitHub and GitHub Pages
+- Visual Studio Code
+
+### Project Reflection
+Throughout this course, I learned how to build a website from the initial wireframe to a responsive, accessible, and interactive portfolio. I developed skills in HTML, CSS, JavaScript, accessibility, responsive design, and website deployment. This project helped me understand how important it is to consider both the appearance and functionality of a website, as well as the experience of the people using it.

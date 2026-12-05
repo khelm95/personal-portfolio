@@ -496,3 +496,8 @@ a:focus-visible {
     border-radius: 8px;
     line-height: 1.6;
 }
+/* Projects page layout */
+
+.projects-page > section {
+    grid-column: 1 / -1;
+}
